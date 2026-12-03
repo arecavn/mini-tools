@@ -5,7 +5,7 @@ Mẹo và tool nhỏ, mỗi cái giải một chuyện phiền hằng ngày. Cop
 
 | Tool | Alias | Nền tảng | Giải quyết |
 |---|---|---|---|
-| [MacBook gõ tiếng Việt không được](macbook/fix-vietnamese-typing/) | `fixkeyvi` | MacBook (macOS) | OpenKey / EVKey / GoTiengViet tự nhiên không gõ được dấu. Trước: 10–30 phút mò, hay phải restart máy. Giờ: vài giây, biết luôn app gây lỗi |
+| [MacBook gõ tiếng Việt không được](macbook/fix-vietnamese-typing/) | `fixkeyvi` | MacBook (macOS) | OpenKey / EVKey / GoTiengViet tự nhiên không gõ được dấu. Trước: Log Out mất vài phút, đóng hết app. Giờ: dưới 3 giây, app và việc đang chạy còn nguyên |
 
 ## Mẹo: alias — gõ 1 từ thay cho cả đoạn lệnh
 
