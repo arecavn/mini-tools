@@ -5,7 +5,7 @@ Mẹo và tool nhỏ, mỗi cái giải một chuyện phiền hằng ngày. Cop
 
 | Tool | Alias | Nền tảng | Giải quyết |
 |---|---|---|---|
-| [Mac gõ tiếng Việt không được](mac/fix-vietnamese-typing/) | `fixkeyvi` | macOS | OpenKey / EVKey / GoTiengViet tự nhiên không gõ được dấu — chỉ ra app đang giữ Secure Input và gỡ kẹt |
+| [MacBook gõ tiếng Việt không được](macbook/fix-vietnamese-typing/) | `fixkeyvi` | MacBook (macOS) | OpenKey / EVKey / GoTiengViet tự nhiên không gõ được dấu — chỉ ra app đang giữ Secure Input và gỡ kẹt |
 
 ## Mẹo: alias — gõ 1 từ thay cho cả đoạn lệnh
 

@@ -1,4 +1,4 @@
-# Mac gõ tiếng Việt không được — sửa bằng 1 lệnh
+# MacBook gõ tiếng Việt không được — sửa bằng 1 lệnh
 
 Đang gõ bình thường thì OpenKey / EVKey / GoTiengViet tự nhiên "đơ", chỉ ra chữ không dấu. Khởi động lại app thường **không** ăn thua, vì thủ phạm hay là **Secure Input** (chế độ nhập bảo mật): một app khác (ô mật khẩu trong trình duyệt, Terminal, 1Password, app ngân hàng…) bật nó rồi không tắt, macOS chặn mọi bộ gõ.
 
@@ -7,12 +7,12 @@ Script này sẽ:
 2. Kiểm tra Secure Input có bị kẹt không, và **chỉ đích danh app đang giữ nó**.
 3. Hỏi có khóa màn hình không — mở khóa lại là Secure Input được nhả ra.
 
-## Cài đặt (macOS) — kèm alias `fixkeyvi`
+## Cài đặt trên MacBook — kèm alias `fixkeyvi`
 
 Dán 1 dòng này vào Terminal:
 
 ```sh
-mkdir -p ~/bin && curl -fsSL https://raw.githubusercontent.com/arecavn/mini-tools/main/mac/fix-vietnamese-typing/fix-vietnamese-typing.sh -o ~/bin/fix-vietnamese-typing.sh && chmod +x ~/bin/fix-vietnamese-typing.sh && echo "alias fixkeyvi='~/bin/fix-vietnamese-typing.sh'" >> ~/.zshrc && source ~/.zshrc
+mkdir -p ~/bin && curl -fsSL https://raw.githubusercontent.com/arecavn/mini-tools/main/macbook/fix-vietnamese-typing/fix-vietnamese-typing.sh -o ~/bin/fix-vietnamese-typing.sh && chmod +x ~/bin/fix-vietnamese-typing.sh && echo "alias fixkeyvi='~/bin/fix-vietnamese-typing.sh'" >> ~/.zshrc && source ~/.zshrc
 ```
 
 Từ giờ, mỗi lần bộ gõ đơ: mở Terminal, gõ `fixkeyvi`, Enter. Xong.
@@ -33,4 +33,4 @@ Vẫn kẹt sau khi mở khóa → menu Apple › Log Out (đăng xuất) là ch
 
 ## English
 
-Vietnamese input (OpenKey, EVKey, GoTiengViet) suddenly stops working on macOS? Usually another app left **Secure Input** on, which blocks every input method. This script restarts your input app, names the app holding Secure Input, and offers a screen lock to release it. The install line above also adds the alias `fixkeyvi`, so the fix is one word away next time.
+Vietnamese input (OpenKey, EVKey, GoTiengViet) suddenly stops working on a MacBook (macOS)? Usually another app left **Secure Input** on, which blocks every input method. This script restarts your input app, names the app holding Secure Input, and offers a screen lock to release it. The install line above also adds the alias `fixkeyvi`, so the fix is one word away next time.
