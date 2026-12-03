@@ -1,6 +1,6 @@
 #!/bin/zsh
-# fix-vietnamese-typing.sh (alias: fixkeyvi): Vietnamese typing stopped working on a MacBook (macOS) (OpenKey, EVKey, GoTiengViet)
-# -> restart the input app, show which app holds Secure Input, offer a screen lock to release it.
+# fix-vietnamese-typing.sh (alias: fixkeyvi): fix Vietnamese typing (OpenKey, EVKey, GoTiengViet) on macOS
+# Restarts the input app, shows which app holds Secure Input, offers a screen lock to release it.
 
 apps=(OpenKey EVKey GoTiengViet)
 app=""

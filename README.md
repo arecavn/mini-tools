@@ -1,24 +1,25 @@
 # mini-tools
 
-Mẹo và tool nhỏ, mỗi cái giải một chuyện phiền hằng ngày. Copy dùng ngay, không cần cài gì thêm.
-*Small tips and tools, each fixing one everyday annoyance.*
+Các mẹo và tool nhỏ giúp giải quyết những vấn đề hay gặp hằng ngày. Mỗi tool cài bằng 1 dòng lệnh và có sẵn alias (tên tắt) để gọi nhanh.
 
-| Tool | Alias | Nền tảng | Giải quyết |
+*Small tips and tools for everyday problems. Each one installs with a single command and comes with a short alias.*
+
+| Tool | Alias | Vấn đề | Trước → Giờ |
 |---|---|---|---|
-| [MacBook gõ tiếng Việt không được](macbook/fix-vietnamese-typing/) | `fixkeyvi` | MacBook (macOS) | OpenKey / EVKey / GoTiengViet tự nhiên không gõ được dấu. Trước: Log Out mất vài phút, đóng hết app. Giờ: dưới 3 giây, app và việc đang chạy còn nguyên |
+| [MacBook không gõ được tiếng Việt](macbook/fix-vietnamese-typing/) | `fixkeyvi` | OpenKey / EVKey / GoTiengViet đột nhiên không gõ được dấu | Log Out vài phút, đóng hết app → dưới 3 giây, app đang mở vẫn giữ nguyên |
 
-## Mẹo: alias — gõ 1 từ thay cho cả đoạn lệnh
+## Alias: gõ 1 từ thay cho cả đoạn lệnh
 
-Alias (tên tắt) là một từ ngắn bạn đặt cho một lệnh dài. Mỗi tool ở đây cài sẵn alias, nên lần sau chỉ cần gõ `fixkeyvi` thay vì nhớ đường dẫn hay chuỗi lệnh. Tự tạo alias cho lệnh bạn hay dùng:
+Alias là tên tắt bạn đặt cho một lệnh dài. Mỗi tool ở đây đều cài sẵn alias, nên lần sau chỉ cần gõ `fixkeyvi` thay vì nhớ đường dẫn hay cả chuỗi lệnh. Tạo alias cho lệnh bạn hay dùng:
 
 ```sh
 echo "alias gs='git status'" >> ~/.zshrc && source ~/.zshrc
 ```
 
-- Đặt tên dễ nhớ theo việc nó làm: `fixkeyvi` = fix key(board) vi(ệt).
-- Xem lại các alias đang có: gõ `alias`.
-- Dùng bash thay zsh: đổi `~/.zshrc` thành `~/.bashrc`.
+- Đặt tên theo việc lệnh làm, dễ nhớ: `fixkeyvi` = fix keyboard tiếng Việt.
+- Xem các alias đang có: gõ `alias`.
+- Nếu dùng bash thay vì zsh: đổi `~/.zshrc` thành `~/.bashrc`.
 
-Thấy hữu ích thì cho 1 ⭐, có mẹo hay thì mở Issue/PR nhé.
+Nếu thấy hữu ích, bạn cho repo 1 ⭐ nhé. Có mẹo hay muốn chia sẻ thì mở Issue hoặc Pull Request.
 
 MIT License.
