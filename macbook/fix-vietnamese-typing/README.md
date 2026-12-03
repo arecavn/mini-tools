@@ -2,6 +2,14 @@
 
 Đang gõ bình thường thì OpenKey / EVKey / GoTiengViet tự nhiên "đơ", chỉ ra chữ không dấu. Khởi động lại app thường **không** ăn thua, vì thủ phạm hay là **Secure Input** (chế độ nhập bảo mật): một app khác (ô mật khẩu trong trình duyệt, Terminal, 1Password, app ngân hàng…) bật nó rồi không tắt, macOS chặn mọi bộ gõ.
 
+## Trước đây vs giờ
+
+| | Trước đây: mò từng bước | Giờ: gõ `fixkeyvi` |
+|---|---|---|
+| Thao tác | Tắt/bật lại OpenKey → vẫn đơ → đổi bộ gõ qua lại → Google "macbook không gõ được tiếng việt" → đóng từng app nghi ngờ → khởi động lại máy | 1 lệnh, tự làm hết |
+| Biết vì sao lỗi | Không — đoán mò | Biết ngay app nào đang giữ Secure Input |
+| Thời gian | 10–30 phút, nhiều khi phải restart máy, mất hết cửa sổ đang mở | Vài giây, không cần restart |
+
 Script này sẽ:
 1. Khởi động lại bộ gõ đang chạy (OpenKey, EVKey hoặc GoTiengViet).
 2. Kiểm tra Secure Input có bị kẹt không, và **chỉ đích danh app đang giữ nó**.
