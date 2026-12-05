@@ -59,6 +59,33 @@ Hay gặp nhất: chính Terminal/iTerm đang bật **Secure Keyboard Entry** (t
 
 Nếu mở khóa xong vẫn bị kẹt (ví dụ Secure Input do chính màn hình đăng nhập `loginwindow` giữ), lúc đó mới cần Log Out.
 
+<details>
+<summary><b>Secure Input là gì, khi nào bị bật?</b> (dành cho ai muốn hiểu sâu)</summary>
+
+**Secure Input** (chế độ nhập bảo mật) là tính năng của macOS chống "nghe lén" bàn phím: khi bật, macOS không cho app nào khác đọc phím bạn gõ, để mật khẩu không bị app lạ ghi lại.
+
+Bộ gõ tiếng Việt (OpenKey, EVKey, GoTiengViet) hoạt động bằng cách đọc từng phím bạn gõ rồi đổi `aa` thành `â`. Secure Input chặn việc đọc phím này, nên bộ gõ "câm": gõ Telex/VNI ra nguyên chữ không dấu. Tiện ích gõ tắt (TextExpander, Alfred snippets, Raycast…) cũng bị chặn theo cùng lý do.
+
+**Bật lên khi nào** (bình thường là đúng, chỉ trong lúc đó):
+- Con trỏ đang ở ô mật khẩu: trang đăng nhập trên trình duyệt, ô mật khẩu của app, hộp thoại `sudo`.
+- Terminal / iTerm bật **Secure Keyboard Entry** (trong menu của app): bật là giữ luôn, đến khi tắt.
+- Trình quản lý mật khẩu (1Password, Bitwarden…), app ngân hàng, VPN khi đang nhập mật khẩu.
+- Màn hình khóa và màn hình đăng nhập của macOS (`loginwindow`).
+
+**Vì sao bị kẹt:** app phải tự tắt Secure Input khi bạn rời ô mật khẩu. Nếu app quên tắt, bị treo, hoặc ô mật khẩu bị ẩn đi khi vẫn đang được chọn, chế độ này còn bật mãi, và bộ gõ không gõ được dấu dù bạn đã sang app khác.
+
+**Tự kiểm tra bằng tay:**
+
+```sh
+ioreg -l -w 0 | grep kCGSSessionSecureInputPID
+```
+
+Không ra gì = đang tắt. Ra một số = đang bật, số đó là mã tiến trình (pid) của app giữ nó; xem tên app bằng `ps -p <số đó>`.
+
+Tài liệu của Apple: [Technical Note TN2150: Using Secure Event Input Fairly](https://developer.apple.com/library/archive/technotes/tn2150/_index.html)
+
+</details>
+
 ---
 
 ## English
