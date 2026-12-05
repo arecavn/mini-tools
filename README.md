@@ -6,7 +6,7 @@ Các mẹo và tool nhỏ giúp giải quyết những vấn đề hay gặp h�
 
 | Tool | Alias | Vấn đề | Trước → Giờ |
 |---|---|---|---|
-| [MacBook không gõ được tiếng Việt](macbook/fix-vietnamese-typing/) | `fixkeyvi` | OpenKey / EVKey / GoTiengViet đột nhiên không gõ được dấu | Log Out vài phút, đóng hết app → dưới 3 giây, app đang mở vẫn giữ nguyên |
+| [MacBook không gõ được tiếng Việt](macbook/fix-vietnamese-typing/) | `fixkeyvi` | OpenKey / EVKey / GoTiengViet đột nhiên không gõ được dấu (Telex, VNI ra chữ không dấu) | Log Out vài phút, đóng hết app → dưới 3 giây, app đang mở vẫn giữ nguyên |
 
 ## Alias: gõ 1 từ thay cho cả đoạn lệnh
 
