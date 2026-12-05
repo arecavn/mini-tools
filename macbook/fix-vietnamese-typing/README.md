@@ -1,5 +1,12 @@
 # MacBook không gõ được tiếng Việt: sửa bằng 1 lệnh
 
+Đang gõ thì mất dấu: gõ Telex `vieejt` vẫn ra `vieejt`, gõ VNI `thu73 lai5` vẫn ra `thu73 lai5`, thay vì "việt", "thử lại". Bạn có thể đang gặp đúng lỗi này nếu từng tìm:
+
+- "macbook không gõ được tiếng việt", "mac không gõ được dấu"
+- "openkey không gõ được", "evkey bị lỗi trên mac", "gotiengviet không hoạt động"
+- "gõ telex / vni bị mất dấu", "bộ gõ tiếng việt bị đơ macOS"
+- "secure input macos", "vietnamese input not working mac"
+
 Đang gõ bình thường thì OpenKey / EVKey / GoTiengViet đột nhiên không gõ được dấu. Khởi động lại bộ gõ thường không có tác dụng, vì nguyên nhân hay nằm ở **Secure Input** (chế độ nhập bảo mật của macOS): một app khác (ô mật khẩu trên trình duyệt, Terminal, 1Password, app ngân hàng…) bật chế độ này nhưng không tắt, nên macOS chặn mọi bộ gõ.
 
 ## Trước đây và bây giờ
@@ -48,10 +55,10 @@ Tip: close that app's password field, or quit the app.
 Lock screen to release it? [y/N] y
 ```
 
-Nếu mở khóa xong vẫn bị kẹt (hiếm gặp), lúc đó mới cần Log Out.
+Nếu mở khóa xong vẫn bị kẹt (ví dụ Secure Input do chính màn hình đăng nhập `loginwindow` giữ), lúc đó mới cần Log Out.
 
 ---
 
 ## English
 
-Vietnamese input (OpenKey, EVKey, GoTiengViet) suddenly stops working on your MacBook? Usually another app has left **Secure Input** on, which blocks every input method. This script restarts only your input app, tells you which app holds Secure Input, and offers a screen lock to release it — in under 3 seconds, with all your other apps left as they were. The install command above also adds the alias `fixkeyvi`, so next time the fix is one word away.
+Vietnamese typing (Telex / VNI with OpenKey, EVKey, GoTiengViet) suddenly stops adding accents on your MacBook / macOS? Usually another app has left **Secure Input** on, which blocks every input method. This script restarts only your input app, tells you which app holds Secure Input, and offers a screen lock to release it — in under 3 seconds, with all your other apps left as they were. The install command above also adds the alias `fixkeyvi`, so next time the fix is one word away.
