@@ -23,7 +23,7 @@ Cách thường dùng là **Log Out rồi đăng nhập lại**. Cách này sử
 Script chỉ khởi động lại **bộ gõ**, không động đến app khác:
 1. Khởi động lại bộ gõ đang dùng (OpenKey, EVKey hoặc GoTiengViet).
 2. Kiểm tra Secure Input có đang bị kẹt không, và cho biết **app nào đang giữ nó**.
-3. Nếu Secure Input đang bật: chỉ cách nhả theo đúng app đang giữ (tắt "Secure Keyboard Entry" của Terminal/iTerm, đóng ô mật khẩu, hoặc khóa màn hình Control+Command+Q rồi mở lại). Script không tự gõ phím, không xin thêm quyền.
+3. Nếu Secure Input đang bật: chỉ cách nhả theo đúng app đang giữ. App thường (trình duyệt, app có ô mật khẩu): hỏi có tắt app đó không. Màn hình đăng nhập `loginwindow`: hỏi có khóa màn hình ngay không (mở khóa lại bằng mật khẩu). Terminal/iTerm: chỉ cách tắt "Secure Keyboard Entry", không tắt terminal. Mặc định là **Không**, chỉ làm khi bạn gõ `y`. Script không tự gõ phím, không xin thêm quyền.
 
 ## Cài đặt trên MacBook (kèm alias `fixkeyvi`)
 
@@ -51,8 +51,8 @@ Lệnh cài ở trên làm 4 việc: tạo thư mục `~/bin`, tải script về
 $ fixkeyvi
 OpenKey restarted
 Secure Input: ON, held by /Applications/Google Chrome.app/... (pid 812)
-Fix: close that app's password field or quit the app.
-Still stuck -> lock the screen (Control+Command+Q) and unlock; last resort: Apple menu > Log Out.
+Quit that app to release it (unsaved work in it is lost)? [y/N] y
+Quit pid 812 - try typing now; run fixkeyvi again if still stuck
 ```
 
 Hay gặp nhất: chính Terminal/iTerm đang bật **Secure Keyboard Entry** (trong menu của app). Script sẽ nói thẳng điều này.
@@ -90,4 +90,4 @@ Tài liệu của Apple: [Technical Note TN2150: Using Secure Event Input Fairly
 
 ## English
 
-Vietnamese typing (Telex / VNI with OpenKey, EVKey, GoTiengViet) suddenly stops adding accents on your MacBook / macOS? Usually another app has left **Secure Input** on, which blocks every input method. This script restarts only your input app, tells you which app holds Secure Input and how to release it (no keystrokes sent, no extra permissions) — in under 3 seconds, with all your other apps left as they were. The install command above also adds the alias `fixkeyvi`, so next time the fix is one word away.
+Vietnamese typing (Telex / VNI with OpenKey, EVKey, GoTiengViet) suddenly stops adding accents on your MacBook / macOS? Usually another app has left **Secure Input** on, which blocks every input method. This script restarts only your input app, tells you which app holds Secure Input, and offers to quit that app or lock the screen to release it (asks first, default No; no keystrokes sent, no extra permissions) — in under 3 seconds, with all your other apps left as they were. The install command above also adds the alias `fixkeyvi`, so next time the fix is one word away.
